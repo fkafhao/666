@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://raspy-cell-abba.3023210144.workers.dev/sitemap.xml
